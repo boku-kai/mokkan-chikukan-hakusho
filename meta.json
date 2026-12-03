@@ -1,0 +1,24 @@
+{
+ "id": "w010",
+ "repo": "mokkan-chikukan-hakusho",
+ "repository": "https://github.com/boku-kai/mokkan-chikukan-hakusho",
+ "title": "木簡・竹簡・帛書",
+ "writer": "",
+ "script": "",
+ "era": "戦国・秦・漢",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Western_Han_Wood_Slips_(10095438564).jpg",
+  "license": "CC0",
+  "artist": "Gary Lee Todd",
+  "credit": "Wikimedia Commons"
+ }
+}
